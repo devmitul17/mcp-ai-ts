@@ -1,0 +1,6 @@
+# deps
+node_modules/
+client/.tanstack/*
+client/.tanstack/*
+
+/generated/prisma

@@ -1,0 +1,39 @@
+{
+  "name": "mcp-demo",
+  "type": "module",
+  "main": "./index.js",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "mcp": "bun run --hot mcp/index.ts",
+    "db:push": "bun x drizzle-kit push",
+    "db:studio": "bun x drizzle-kit studio"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.0",
+    "@langchain/core": "^0.3.58",
+    "@langchain/langgraph": "^0.3.3",
+    "@langchain/mcp-adapters": "^0.5.2",
+    "@langchain/ollama": "^0.2.2",
+    "@modelcontextprotocol/sdk": "^1.12.3",
+    "@prisma/client": "^6.11.1",
+    "@scalar/hono-api-reference": "^0.9.6",
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.5.0",
+    "drizzle-orm": "^0.44.2",
+    "hono": "^4.7.11",
+    "hono-openapi": "^0.4.8",
+    "langfuse-langchain": "^3.37.4",
+    "pg": "^8.16.0",
+    "prisma": "^6.11.1",
+    "typescript": "^5.8.3",
+    "zod": "^3.25.67",
+    "zod-openapi": "^4.2.4"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "@types/bun": "^1.2.16",
+    "@types/pg": "^8.15.4",
+    "drizzle-kit": "^0.31.1",
+    "tsx": "^4.20.3"
+  }
+}
